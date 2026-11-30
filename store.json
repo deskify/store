@@ -1,1 +1,19 @@
-
+{
+  "plugins": [
+    {
+      "id": "wheather_official",
+      "name": {
+        "ru": "Погода",
+        "en": "Wheather"
+      },
+      "version": "1.3.0",
+      "api": 2,
+      "download": "plugins/wheather.zip",
+      "size": "16 КБ",
+      "author": "Deskify",
+      "description": "Погода по городу",
+      "min_app": "2.0.0"
+    }
+  ],
+  "themes": []
+}
