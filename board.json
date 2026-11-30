@@ -1,1 +1,39 @@
+{
+  "id": "trailer1",
+  "active": true,
+  "title": {
+    "ru": "Добро пожаловать",
+    "en": "Welcome"
+  },
+  "subtitle": {
+    "ru": "Новая Workspace 2.0.0",
+    "en": "New WorkSpace 2.0.0"
+  },
+  "description": {
+    "ru": "Знакомьтесь с новыми функциями"
+  },
+  "text": {
+    "ru": "Новый дизайн, темы, плагины, интуитивно"
+  },
+  "date": "2026-12-20",
+  "starts": "2026-11-30",
+  "ends": "2027-01-01",
+  "photos": [
+    {
+      "url": "test/img.png",
+      "caption": {
+        "ru": "Будущее",
+        "en": "Future"
+      }
+    }
+  ],
+  "music": {
+    "url": "test/m.mp3",
+    "title": {
+      "ru": "Музыка",
+      "en": "Music"
+    },
+    "loop": true
+  }
+}
 
