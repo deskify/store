@@ -21,10 +21,10 @@
   ],
   "themes": [
     {
-      "id": "theytown-1",
+      "id": "theotown-1",
       "name": {
-        "ru": "TheyTown",
-        "en": "TheyTown"
+        "ru": "TheoTown",
+        "en": "TheoTown"
       },
       "version": "1.0.0",
       "author": {
