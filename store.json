@@ -21,6 +21,18 @@
   ],
   "themes": [
     {
+      "id": "new_year",
+      "name": "Новый год",
+      "version": "1.0.0",
+      "author": "ArturDeskify",
+      "description": "Небольшая тема для новогодней атмосферы!",
+      "min_app": "2.0.0",
+      "accent": "#4459ec",
+      "download": "themes/new_year.zip",
+      "size": "2526 КБ",
+      "preview": "themes/new_year.png"
+    },
+    {
       "id": "theotown-1",
       "name": {
         "ru": "TheoTown",
