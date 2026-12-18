@@ -21,6 +21,21 @@
   ],
   "themes": [
     {
+      "id": "light",
+      "name": {
+        "ru": "Светлая тема",
+        "en": "Light Theme"
+      },
+      "version": "1.0.0",
+      "author": "Deskify",
+      "description": "Светлая тема",
+      "min_app": "2.0.0",
+      "accent": "#ffffff",
+      "download": "themes/light.zip",
+      "size": "357 КБ",
+      "preview": "themes/light.png"
+    },
+    {
       "id": "new_year",
       "name": "Новый год",
       "version": "1.0.0",
