@@ -21,6 +21,21 @@
   ],
   "themes": [
     {
+      "id": "misty-peaks",
+      "name": {
+        "ru": "Туманные горы",
+        "en": "Misty Peaks"
+      },
+      "version": "1.0.0",
+      "author": "Artur",
+      "description": "Горные хребты в дымке: рассвет, сумерки и ночь. Тёплый оранжевый акцент, ветер и мягкие пады.",
+      "min_app": "2.0.0",
+      "accent": "#fb923c",
+      "download": "themes/misty-peaks/misty-peaks.zip",
+      "size": "2063 КБ",
+      "preview": "themes/misty-peaks/preview.jpg"
+    },
+    {
       "id": "neon-city",
       "name": {
         "ru": "Неон-сити",
@@ -34,9 +49,9 @@
       "description": "Синтвейв-закат, ночной город и неоновый дождь. Розовый акцент и мягкий синтезаторный эмбиент.",
       "min_app": "2.0.0",
       "accent": "#ff3ea5",
-      "download": "themes/neon-city/neon-city.zip",
+      "download": "themes/neon-city/neon-city-1.0.0.zip",
       "size": "2439 КБ",
-      "preview": "themes/neon-city/preview.jpg"
+      "preview": "themes/neon-city/preview.png"
     },
     {
       "id": "light",
