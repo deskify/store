@@ -21,6 +21,24 @@
   ],
   "themes": [
     {
+      "id": "cosmos",
+      "name": {
+        "ru": "Космос",
+        "en": "Cosmos"
+      },
+      "version": "1.0.0",
+      "author": {
+        "ru": "Artur",
+        "en": "Artur"
+      },
+      "description": "Туманности, далёкая планета и звёздная пыль. Фиолетовый акцент, гулкий космический дрон.",
+      "min_app": "2.0.0",
+      "accent": "#a78bfa",
+      "download": "themes/cosmos/cosmos.zip",
+      "size": "2156 КБ",
+      "preview": "themes/cosmos/preview.jpg"
+    },
+    {
       "id": "deep-ocean",
       "name": {
         "ru": "Глубокий океан",
