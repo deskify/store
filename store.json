@@ -21,6 +21,21 @@
   ],
   "themes": [
     {
+      "id": "deep-ocean",
+      "name": {
+        "ru": "Глубокий океан",
+        "en": "Deep Ocean"
+      },
+      "version": "1.0.0",
+      "author": "Artur",
+      "description": "Лучи света в глубине, медузы-светлячки и закат над морем. Шум волн.",
+      "min_app": "2.0.0",
+      "accent": "#22d3ee",
+      "download": "themes/deep-ocean/deep-ocean.zip",
+      "size": "2243 КБ",
+      "preview": "themes/deep-ocean/preview.jpg"
+    },
+    {
       "id": "misty-peaks",
       "name": {
         "ru": "Туманные горы",
