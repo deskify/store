@@ -1,39 +1,40 @@
 {
-  "id": "trailer1",
+  "id": "newyear2027",
   "active": true,
   "title": {
-    "ru": "Добро пожаловать",
-    "en": "Welcome"
+    "ru": "С Новым годом!",
+    "en": "Happy New Year!"
   },
   "subtitle": {
-    "ru": "Новая Workspace 2.0.0",
-    "en": "New WorkSpace 2.0.0"
+    "ru": "Пусть 2027 год будет ярким!",
+    "en": "Make 2027 a bright year!"
   },
   "description": {
-    "ru": "Спасибо за установку!"
+    "ru": "Спасибо, что вы с Workspace. Желаем счастья, вдохновения и новых достижений!",
+    "en": "Thank you for being with Workspace. Wishing you happiness, inspiration, and new achievements!"
   },
   "text": {
-    "ru": "Новый дизайн, темы, плагины, интуитивно понятный интерфейс"
+    "ru": "Новый год — новые возможности. До встречи в 2027 году!",
+    "en": "A new year, new opportunities. See you in 2027!"
   },
-  "date": "2026-12-20",
-  "starts": "2026-12-20",
-  "ends": "2026-12-30",
+  "date": "2026-12-31",
+  "starts": "2026-12-31",
+  "ends": "2027-01-10",
   "photos": [
     {
-      "url": "test/p2.jpg",
+      "url": "photo.jpg",
       "caption": {
-        "ru": "2.0.0",
-        "en": "2.0.0"
+        "ru": "С Новым 2027 годом!",
+        "en": "Happy New Year 2027!"
       }
     }
   ],
   "music": {
-    "url": "test/m.mp3",
+    "url": "music.mp3",
     "title": {
-      "ru": "Музыка",
-      "en": "Music"
+      "ru": "Новогодняя музыка",
+      "en": "New Year Music"
     },
     "loop": true
   }
 }
-
